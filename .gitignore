@@ -1,0 +1,7 @@
+.aptos/
+build/
+.env
+.vscode/
+*/node_modules/
+*/.env
+docs/

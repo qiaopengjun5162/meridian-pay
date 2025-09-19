@@ -1,0 +1,22 @@
+[package]
+name = "meridianpay_core"
+version = "1.0.0"
+authors = []
+
+[addresses]
+meridianpay_core = "_"
+dex_contract = "0x3673bee9e7b78ae63d4a9e3d58425bc97e7f3b8d68efc846ee732b14369333dd"
+deployer = "0xbb"
+commission = "0xcc"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dependencies]
+dex = { git = "https://github.com/Hyperfluid/hyperfluid-interface", rev = "f3aee853ba1105104772205bcfba1347974c145a" }
+
+[dev-dependencies]
